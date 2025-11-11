@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔥 OfertaZap - Ofertas IMPERDÍVEIS! 💰</title>
+  <meta name="description" content="As MELHORES ofertas do Brasil! Mercado Livre, Amazon e Shopee com DESCONTOS INSANOS! 🚨">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #FF1744 0%, #FF6F00 50%, #FFC107 100%);
+      color: #fff;
+      overflow-x: hidden;
+      position: relative;
+    }
+    
+    /* Animação de fundo */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 20% 50%, rgba(255, 23, 68, 0.3) 0%, transparent 50%),
+                  radial-gradient(circle at 80% 80%, rgba(255, 193, 7, 0.3) 0%, transparent 50%);
+      animation: pulseBackground 4s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+    
+    @keyframes pulseBackground {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+    
+    header {
+      background: linear-gradient(135deg, #D50000 0%, #FF6D00 100%);
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    
+    header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+      animation: shine 3s infinite;
+    }
+    
+    @keyframes shine {
+      0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+      100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+    }
+    
+    h1 {
+      font-size: 42px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-shadow: 4px 4px 8px rgba(0,0,0,0.5);
+      animation: bounce 2s ease-in-out infinite;
+      position: relative;
+      z-index: 2;
+    }
+    
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .destaque {
+      background: linear-gradient(90deg, #FFEB3B, #FFC107, #FFEB3B);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradientShift 2s ease infinite;
+      display: inline-block;
+    }
+    
+    @keyframes gradientShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    
+    .alerta {
+      background: #FFEB3B;
+      color: #D50000;
+      padding: 15px;
+      margin: 20px auto;
+      max-width: 800px;
+      border-radius: 15px;
+      font-weight: 800;
+      font-size: 20px;
+      box-shadow: 0 5px 20px rgba(255,235,59,0.5);
+      animation: pulse 1.5s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    
+    main {
+      padding: 50px 20px;
+      position: relative;
+      z-index: 1;
+    }
+    
+    h2 {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 40px;
+      text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+      color: #FFF;
+    }
+    
+    .lojas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .card {
+      background: linear-gradient(145deg, #ffffff, #f0f0f0);
+      border-radius: 25px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+      border: 3px solid transparent;
+    }
+    
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(45deg, #FF1744, #FFC107, #00E676, #2196F3, #FF1744);
+      background-size: 300% 300%;
+      border-radius: 25px;
+      z-index: -1;
+      animation: borderGlow 3s ease infinite;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+    
+    .card:hover::before {
+      opacity: 1;
+    }
+    
+    @keyframes borderGlow {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    
+    .card:hover {
+      transform: translateY(-15px) scale(1.05);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+    
+    .badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: linear-gradient(135deg, #FF1744, #D50000);
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 800;
+      font-size: 12px;
+      box-shadow: 0 4px 15px rgba(255,23,68,0.5);
+      animation: shake 2s ease-in-out infinite;
+    }
+    
+    @keyframes shake {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-5deg); }
+      75% { transform: rotate(5deg); }
+    }
+    
+    .card img {
+      max-width: 120px;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 5px 15px rgba(0,0,0,0.2));
+      transition: transform 0.3s;
+    }
+    
+    .card:hover img {
+      transform: scale(1.1) rotate(5deg);
+    }
+    
+    .card h3 {
+      color: #212121;
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    
+    .card p {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #00E676, #00C853);
+      color: #fff;
+      padding: 15px 35px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 18px;
+      text-decoration: none;
+      text-transform: uppercase;
+      box-shadow: 0 8px 25px rgba(0,230,118,0.4);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .btn::before {
+      content: '👉';
+      position: absolute;
+      left: -30px;
+      transition: left 0.3s ease;
+    }
+    
+    .btn:hover::before {
+      left: 10px;
+    }
+    
+    .btn:hover {
+      background: linear-gradient(135deg, #00C853, #00E676);
+      transform: scale(1.1);
+      box-shadow: 0 12px 35px rgba(0,230,118,0.6);
+    }
+    
+    .btn:active {
+      transform: scale(0.95);
+    }
+    
+    footer {
+      background: linear-gradient(135deg, #212121, #424242);
+      padding: 30px 20px;
+      margin-top: 60px;
+      color: #BDBDBD;
+      text-align: center;
+      box-shadow: 0 -5px 20px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 1;
+    }
+    
+    footer p {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    
+    .social {
+      margin-top: 15px;
+      font-size: 24px;
+    }
+    
+    .social span {
+      margin: 0 10px;
+      cursor: pointer;
+      transition: transform 0.3s;
+      display: inline-block;
+    }
+    
+    .social span:hover {
+      transform: scale(1.3) rotate(360deg);
+    }
+    
+    @media (max-width: 768px) {
+      h1 { font-size: 28px; }
+      h2 { font-size: 24px; }
+      .lojas { grid-template-columns: 1fr; }
+    }
+    
+    /* Estrelas flutuantes */
+    .estrela {
+      position: fixed;
+      color: #FFC107;
+      font-size: 20px;
+      animation: float 3s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Estrelas decorativas -->
+  <div class="estrela" style="top: 10%; left: 10%;">⭐</div>
+  <div class="estrela" style="top: 20%; right: 15%; animation-delay: 0.5s;">💎</div>
+  <div class="estrela" style="bottom: 30%; left: 5%; animation-delay: 1s;">🔥</div>
+  <div class="estrela" style="bottom: 20%; right: 10%; animation-delay: 1.5s;">⚡</div>
+  
+  <header>
+    <h1>🔥 <span class="destaque">OFERTAZAP</span> 🔥</h1>
+    <p style="font-size: 18px; font-weight: 600; margin-top: 10px;">💰 Vitrine de Tesouros do Brasil! 💎</p>
+  </header>
+  
+  <div class="alerta">
+    🚨 ATENÇÃO! Ofertas por TEMPO LIMITADO! Corre que vai acabar! 🏃‍♂️💨
+  </div>
+  
+  <main>
+    <h2>🎯 Escolha sua categoria e ECONOMIZE MUITO! 🤑</h2>
+    
+    <div class="lojas">
+      <div class="card">
+        <div class="badge">🔥 HOT</div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/MercadoLibre_logo.svg" alt="Mercado Livre">
+        <h3>💅 Cuidados Pessoais</h3>
+        <p>As melhores ofertas de beleza, perfumes e cuidados!</p>
+        <a href="https://mercadolivre.com/sec/33KYALv" class="btn" target="_blank">Ver Ofertas! 🛒</a>
+      </div>
+      
+      <div class="card">
+        <div class="badge">⚡ NOVO</div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/MercadoLibre_logo.svg" alt="Mercado Livre">
+        <h3>🔧 Ferramentas</h3>
+        <p>Equipamentos profissionais com preços incríveis!</p>
+        <a href="https://mercadolivre.com/sec/2UbPnKF" class="btn" target="_blank">Ver Ofertas! 🛒</a>
+      </div>
+      
+      <div class="card">
+        <div class="badge">💥 TOP</div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Shopee_logo.svg" alt="Shopee">
+        <h3>🎁 Melhores Achados</h3>
+        <p>Produtos selecionados com descontos INSANOS!</p>
+        <a href="https://collshp.com/vitrinedetesouros?share_channel_code=1" class="btn" target="_blank">Ver Ofertas! 🛒</a>
+      </div>
+      
+      <div class="card">
+        <div class="badge">👑 VIP</div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+        <h3>🏆 Mais Vendidos</h3>
+        <p>Os produtos mais desejados do momento!</p>
+        <a href="https://amzn.to/47P3ey9" class="btn" target="_blank">Ver Ofertas! 🛒</a>
+      </div>
+    </div>
+  </main>
+  
+  <footer>
+    <p><strong>💯 OfertaZap - Vitrine de Tesouros</strong></p>
+    <p>As melhores ofertas reunidas em um só lugar! 🎯</p>
+    <div class="social">
+      <span>📱</span>
+      <span>💬</span>
+      <span>🔔</span>
+    </div>
+    <p style="margin-top: 15px; font-size: 12px;">© 2025 OfertaZap. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
